@@ -1,0 +1,4 @@
+#!/bin/bash
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+/usr/bin/play -q /home/rocksat/quack/quack.mp3 > /dev/null 2>&1
+/usr/bin/play -q /home/rocksat/quack/quack.mp3 > /dev/null 2>&1

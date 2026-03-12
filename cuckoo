@@ -1,0 +1,15 @@
+#!/bin/bash
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+
+UPPER_LIMIT=$(date +"%H")
+/usr/bin/play -q /home/rocksat/quack/cuckoo_start.mp3 > /dev/null 2>&1
+
+for ((i=1; i <= $UPPER_LIMIT; i++)); do
+    /usr/bin/play -q /home/rocksat/quack/cuckoo_single.mp3 > /dev/null 2>&1
+    sleep 0.4
+done
+
+
+#/usr/bin/play -q /home/rocksat/quack/quack.mp3 > /dev/null 2>&1
+#/usr/bin/play -q /home/rocksat/quack/quack.mp3 > /dev/null 2>&1
+#/usr/bin/play -q /home/rocksat/quack/quack.mp3 > /dev/null 2>&1
